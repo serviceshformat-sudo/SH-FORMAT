@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SH FORMAT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-animation">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+</div>
+
+
+<header>
+    <div class="logo">
+        <img src="images/logo.jpg" alt="Logo SH FORMAT">
+        <span>SH FORMAT</span>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <!-- 🔥 Lien corrigé -->
+            <li><a href="service.html#services">Services</a></li>
+            <li><a href="#" id="open-contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="banner">
+    <img src="images/banner.jpg" alt="Bannière SH FORMAT">
+
+    <div class="banner-text">
+        BIENVENUE SUR LA PLATE FORME SH FORMAT
+    </div>
+</div>
+
+<section id="services">
+
+    <section class="intro">
+        <p class="intro-main">
+            Services Formation & Assistance
+        </p>
+
+        <p class="intro-extra">
+           Découvrez un service professionnel pour renforcer vos setups et les rendre optimaux.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h1>Formation</h1>
+ 
+                <ul class="services-list">
+                  <li>🧑‍💻 MS DOS</li>
+                  <li>🧑‍💻 Initiation informatique</li>
+                  <li>🧑‍💻 Bureautique (Word, Excel)</li>
+                  <li>🧑‍💻 Installation des systèmes d’exploitation</li>
+                  <li>🧑‍💻 Installation des logiciels</li>
+                  <li>🧑‍💻 Réseau et configuration des imprimantes</li>
+                  <li>🧑‍💻 Programmation</li>
+                  <li>🧑‍💻 Création de sites web (Web Design)</li>
+                  <li>🎨 Graphisme & Sérigraphie</li>
+                  <li>🎥📸 Photographie & montage vidéo</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h1>Nos services</h1>
+
+                <ul class="services-list">
+                   <li>✅ Réparation PC & Laptop</li>
+                   <li>✅ Installation logiciels & Windows</li>
+                   <li>✅ Assistance technique</li>
+                   <li>✅ Installation Windows (10 / 11)</li>
+                   <li>✅ Pilotes (audio, wifi, chipset)</li>
+                   <li>✅ Nettoyage logiciel</li>
+                   <li>✅ Sauvegarde & récupération</li>
+                   <li>✅ Changement HDD → SSD</li>
+                   <li>✅ Diagnostic pannes</li>
+                   <li>✅ Sécurité informatique</li>
+                   <li>✅ Réseaux</li>
+                   <li>✅ IA pratique</li>
+                   <li>✅ Optimisation PC lents</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h1>Pourquoi nous choisir ?</h1>
+
+                <ul class="why-list">
+                   <li>✔ Rapidité d’intervention</li>
+                   <li>✔ Expertise et professionnalisme</li>
+                   <li>✔ Solutions adaptées à vos besoins</li>
+                   <li>✔ Sécurité de vos données</li>
+                   <li>✔ Prévention et suivi régulier</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+</section>
+
+<footer>
+    <p>© 2026 SH FORMAT</p>
+</footer>
+
+
+<a href="https://wa.me/2290192335657?text=Bonjour%20SH%20FORMAT%20je%20veux%20un%20service"
+target="_blank" id="whatsapp-button">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<div id="chatbot-btn">
+    <i class="fas fa-robot"></i>
+</div>
+
+<div id="chatbot-window">
+    <div id="chatbot-header">
+        SH FORMAT Assistant
+        <span id="chatbot-close">✖</span>
+    </div>
+
+    <div id="chatbot-messages">
+        <div class="bot-msg">🙂 Bonjour ! Comment puis-je vous aider ?</div>
+    </div>
+
+    <form id="chatbot-form">
+        <input type="text" id="chatbot-input" placeholder="Écrivez votre message..." required>
+        <button type="submit">Envoyer</button>
+    </form>
+</div>
+
+<div id="success-msg" style="display:none; color:#22c55e; margin-top:10px;">
+    ✔ Message envoyé avec succès !
+</div>
+
+<div id="contact-popup">
+    <div id="contact-box">
+
+        <div id="contact-header">
+            Contact SH FORMAT
+            <span id="close-contact">✖</span>
+        </div>
+
+        <form action="https://formspree.io/f/xaqpveyq" method="POST">
+            <input type="text" name="name" placeholder="Votre nom" required>
+            <input type="email" name="email" placeholder="Votre email" required>
+            <textarea name="message" placeholder="Votre message..." rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+
+        <a href="https://wa.me/2290192335657?text=Bonjour%20SH%20FORMAT%20je%20veux%20un%20service"
+           target="_blank" rel="noopener noreferrer" class="wa-btn">
+            📱 WhatsApp direct
+        </a>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
